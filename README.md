@@ -32,7 +32,7 @@
   A **Python Dash dashboard** analyzing wildfire impacts over the past decade, following reproducible, modular development practices.
 
 - **🚢 Semi-Supervised Vessel Trajectory Analysis (Private repo)**  
-  An end-to-end **semi-supervised ML pipeline** that categorizes vessel activity using spatio-temporal AIS data, delivering actionable insights for industry partners.. 
+  An end-to-end **semi-supervised ML pipeline** that categorizes vessel activity using spatio-temporal AIS data, delivering actionable insights for industry partners.
 
 ---
 
